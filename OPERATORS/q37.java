@@ -1,0 +1,9 @@
+import java.util.Scanner;
+public class q37 {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int min=sc.nextInt();
+        int sec=min*60;
+        System.out.println("seconds are:"+sec);
+        }   
+    }
