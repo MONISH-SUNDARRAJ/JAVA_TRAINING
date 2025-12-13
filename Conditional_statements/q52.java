@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class q52 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int amount = sc.nextInt();
+
+        if (amount >= 5000)
+            System.out.println("20% Discount");
+        else if (amount >= 3000)
+            System.out.println("10% Discount");
+        else
+            System.out.println("No Discount");
+    }
+}
